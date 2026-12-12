@@ -1,0 +1,33 @@
+{
+ "name": "penguins",
+ "version": "v1_r2",
+ "test": "chi2var",
+ "columns": [
+  "A",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/penguins/v1/penguins.xlsx",
+  "version": "v1",
+  "sha256": "4bfd5c26ecaff9445b71333fb79db1925e713dd95e5b36bd712d86491bd3813e"
+ },
+ "sheet": "penguins",
+ "column_map": {
+  "A": "",
+  "value": "body_mass_g",
+  "filter": "",
+  "mult": "0.001"
+ },
+ "rows": {
+  "read": 344,
+  "kept": 342,
+  "filtered": 0,
+  "dropped": 2
+ },
+ "converter": {
+  "file": "make_datasets_chi2.py",
+  "sha256": "b579f3bbe5a6b389614ca78bad395b871c6f48eb59271a35e56e6f69b107212b"
+ },
+ "data_sha256": "9831cb6b5ec2f62c279b61eaecd0fc4bd6985404fe18ad945b659d07d4b4aa63",
+ "created": "2026-12-12T02:05:07+00:00"
+}

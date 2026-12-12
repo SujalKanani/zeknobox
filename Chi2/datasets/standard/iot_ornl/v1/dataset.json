@@ -1,0 +1,33 @@
+{
+ "name": "iot_ornl",
+ "version": "v1",
+ "test": "chi2var",
+ "columns": [
+  "sample",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/iot_ornl/v1/iot_ornl.xlsx",
+  "version": "v1",
+  "sha256": "8607c9e256cee089cbb76511c49803a799895d854b6116ef0e81ac39bbd96a6a"
+ },
+ "sheet": "data",
+ "column_map": {
+  "sample": "",
+  "value": "value",
+  "filter": "",
+  "mult": ""
+ },
+ "rows": {
+  "read": 75,
+  "kept": 75,
+  "filtered": 0,
+  "dropped": 0
+ },
+ "converter": {
+  "file": "make_datasets_chi2.py",
+  "sha256": "18fb103a60a4308e1fccae56abaa63832f5093e596ed7b761b45f705ea11da59"
+ },
+ "data_sha256": "84b59879046d4355f40f0529a59d90449a0a511672114a444fe890f148804e2b",
+ "created": "2026-11-23T19:25:32+00:00"
+}

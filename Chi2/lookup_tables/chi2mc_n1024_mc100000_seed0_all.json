@@ -1,0 +1,19 @@
+{
+ "name": "chi2mc_n1024_mc100000_seed0_all",
+ "dist": "chi2",
+ "df": [
+  1,
+  1024
+ ],
+ "rows": 1024,
+ "columns": "df,lam,mu,sigma",
+ "method": "Monte Carlo start (N_MC draws of chi2(df), stream default_rng([TABLE_SEED, df]), boxcox_normmax MLE, mean and sd of the transformed draws), then Nelder-Mead on the log-MSE of the one-sided upper-tail p at the exact tail quantiles only (TAIL_POINTS)",
+ "n_mc": 100000,
+ "table_seed": 0,
+ "tail_points": "all",
+ "seconds": 176.09835648536682,
+ "workers": 16,
+ "numpy": "2.1.2",
+ "made_by": "run_setup_pro.py (circuit_c1.table_rows)",
+ "created": "2026-12-11 20:43:10"
+}

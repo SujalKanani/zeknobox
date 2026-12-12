@@ -1,0 +1,33 @@
+{
+ "name": "penguins",
+ "version": "v1",
+ "test": "ttest1",
+ "columns": [
+  "A",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/penguins/v1/penguins.xlsx",
+  "version": "v1",
+  "sha256": "4bfd5c26ecaff9445b71333fb79db1925e713dd95e5b36bd712d86491bd3813e"
+ },
+ "sheet": "penguins",
+ "column_map": {
+  "A": "sex",
+  "value": "flipper_length_mm",
+  "filter": "",
+  "mult": ""
+ },
+ "rows": {
+  "read": 344,
+  "kept": 333,
+  "filtered": 0,
+  "dropped": 11
+ },
+ "converter": {
+  "file": "make_datasets_t.py",
+  "sha256": "521d8488892dc01f4eac99365a63e5ed64f826067120ec06b1b59adcd6884dc7"
+ },
+ "data_sha256": "1f447756e7097bedbf7744e903ceb1acde0a0ec7df7540c0b4cb9556feff3bb2",
+ "created": "2026-12-12T05:07:00+00:00"
+}

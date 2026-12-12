@@ -1,0 +1,17 @@
+{
+ "name": "iot_ornl",
+ "version": "v1",
+ "test": "chi2var",
+ "source": "IOT_ORNL_data.csv zbar rows, lab load_iot_row transformation (z + m, m appended); one sample per CSV row",
+ "received": "2026-11-23T19:25:32+00:00",
+ "received_by": "",
+ "licence": "",
+ "original_path": "<lab>/chi2_variance/examples/raw/iot_ornl.xlsx",
+ "files": [
+  {
+   "name": "iot_ornl.xlsx",
+   "size": 12488,
+   "sha256": "8607c9e256cee089cbb76511c49803a799895d854b6116ef0e81ac39bbd96a6a"
+  }
+ ]
+}

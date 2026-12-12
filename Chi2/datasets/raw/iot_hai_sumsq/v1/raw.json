@@ -1,0 +1,17 @@
+{
+ "name": "iot_hai_sumsq",
+ "version": "v1",
+ "test": "chi2var",
+ "source": "IOT_HAI_data.csv zbar rows, Helmert embedding (k+1 values, centred SS = sum z^2 = T_res, df k); statistic of lab run.py",
+ "received": "2026-12-11T18:41:52+00:00",
+ "received_by": "",
+ "licence": "",
+ "original_path": "examples/raw/iot_hai_sumsq.xlsx",
+ "files": [
+  {
+   "name": "iot_hai_sumsq.xlsx",
+   "size": 9861,
+   "sha256": "280efba192465b985a8986779438eed5b445379fcfc76162937036a3034b0935"
+  }
+ ]
+}

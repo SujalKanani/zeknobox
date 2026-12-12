@@ -1,0 +1,33 @@
+{
+ "name": "penguins",
+ "version": "v1",
+ "test": "chi2var",
+ "columns": [
+  "A",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/penguins/v1/penguins.xlsx",
+  "version": "v1",
+  "sha256": "4bfd5c26ecaff9445b71333fb79db1925e713dd95e5b36bd712d86491bd3813e"
+ },
+ "sheet": "penguins",
+ "column_map": {
+  "A": "",
+  "value": "flipper_length_mm",
+  "filter": "",
+  "mult": ""
+ },
+ "rows": {
+  "read": 344,
+  "kept": 342,
+  "filtered": 0,
+  "dropped": 2
+ },
+ "converter": {
+  "file": "make_datasets_chi2.py",
+  "sha256": "b579f3bbe5a6b389614ca78bad395b871c6f48eb59271a35e56e6f69b107212b"
+ },
+ "data_sha256": "7e8529b2903510a62c617fbd2e9d94d6e63005b151b74fc3b03f2887faa3652e",
+ "created": "2026-12-12T01:26:06+00:00"
+}

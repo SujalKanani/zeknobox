@@ -1,0 +1,24 @@
+{
+ "name": "fmc_n51x51_mc100000_seed0_all",
+ "dist": "F",
+ "df1": [
+  1,
+  51
+ ],
+ "df2": [
+  1,
+  51
+ ],
+ "rows": 2601,
+ "columns": "df1,df2,lam,mu,sigma",
+ "order": "df1 outer, df2 inner: row = (df1 - 1) * N2 + df2 - 1 (lab values_flat)",
+ "method": "Monte Carlo start (N_MC draws of F(df1, df2), stream default_rng([TABLE_SEED, df1, df2]), boxcox_normmax MLE, mean and sd of the transformed draws), then Nelder-Mead on the log-MSE of the one-sided upper-tail p at the exact tail quantiles only (TAIL_POINTS); cells with |lambda| < 1e-3 after the first fit are fitted again from a non-degenerate simplex (lower loss kept)",
+ "n_mc": 100000,
+ "table_seed": 0,
+ "tail_points": "all",
+ "seconds": 466.23440074920654,
+ "workers": 16,
+ "numpy": "2.1.2",
+ "made_by": "run_setup_pro.py (circuit_c1.table_cells)",
+ "created": "2026-12-11 20:29:07"
+}

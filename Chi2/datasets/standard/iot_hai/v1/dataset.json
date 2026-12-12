@@ -1,0 +1,33 @@
+{
+ "name": "iot_hai",
+ "version": "v1",
+ "test": "chi2var",
+ "columns": [
+  "sample",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/iot_hai/v1/iot_hai.xlsx",
+  "version": "v1",
+  "sha256": "831d3f8acbec56b0fa37174369a5c45cd3a039a65d208f281a00433ef3e2eced"
+ },
+ "sheet": "data",
+ "column_map": {
+  "sample": "",
+  "value": "value",
+  "filter": "",
+  "mult": ""
+ },
+ "rows": {
+  "read": 108,
+  "kept": 108,
+  "filtered": 0,
+  "dropped": 0
+ },
+ "converter": {
+  "file": "make_datasets_chi2.py",
+  "sha256": "18fb103a60a4308e1fccae56abaa63832f5093e596ed7b761b45f705ea11da59"
+ },
+ "data_sha256": "d293e517e6b0ec83aa33fde23d8ef9f4d782ea66386b3964117edd403cbffc81",
+ "created": "2026-11-23T19:25:32+00:00"
+}

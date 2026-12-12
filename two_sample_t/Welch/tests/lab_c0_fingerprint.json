@@ -1,0 +1,60 @@
+{
+  "made": "from the original implementation, before it was archived",
+  "python": "3.10.22",
+  "files": {
+    "circuit_c0_welch.py": {
+      "lab_file": "original/Welch/circuit_c0_welch.py",
+      "lab_file_sha256": "d64e6adf0aea6ec328dd6a9060fe923494bfef23b4904498d87aeddd9d6673aa",
+      "nodes": {
+        "TwoSampleTWelchCircuit": "4d8ef14b63773a6cbafa115488b8d47f4bc00a376941b42f55aeeea3db207d5f"
+      }
+    }
+  },
+  "lab_table": {
+    "lab_file": "original/Welch/circuit_c1.py",
+    "lab_file_sha256": "5559444438cb996bcc10f4b86a3d40fc08bea029b3722fb47662fef2fcd0fe69",
+    "function": "make_lookup_table(8, 1), seed 0, 50000 draws (Monte Carlo; float32, as the original saved them; equal to the first 8 rows of the original lookup.json)",
+    "rows": {
+      "1": [
+        0.0020684506744146347,
+        0.004112994764000177,
+        1.5692411661148071
+      ],
+      "2": [
+        0.14941249787807465,
+        -0.22707748413085938,
+        1.171297311782837
+      ],
+      "3": [
+        0.22737348079681396,
+        -0.28888651728630066,
+        1.0169885158538818
+      ],
+      "4": [
+        0.2793729603290558,
+        -0.3109370470046997,
+        0.9359533786773682
+      ],
+      "5": [
+        0.30672019720077515,
+        -0.3305733799934387,
+        0.8943160176277161
+      ],
+      "6": [
+        0.3234078586101532,
+        -0.34158551692962646,
+        0.8672400116920471
+      ],
+      "7": [
+        0.3380005955696106,
+        -0.3461810350418091,
+        0.8438202142715454
+      ],
+      "8": [
+        0.3474002480506897,
+        -0.35459211468696594,
+        0.8266158699989319
+      ]
+    }
+  }
+}

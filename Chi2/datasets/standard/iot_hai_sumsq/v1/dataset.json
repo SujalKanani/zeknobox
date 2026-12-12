@@ -1,0 +1,33 @@
+{
+ "name": "iot_hai_sumsq",
+ "version": "v1",
+ "test": "chi2var",
+ "columns": [
+  "A",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/iot_hai_sumsq/v1/iot_hai_sumsq.xlsx",
+  "version": "v1",
+  "sha256": "280efba192465b985a8986779438eed5b445379fcfc76162937036a3034b0935"
+ },
+ "sheet": "data",
+ "column_map": {
+  "A": "A",
+  "value": "value",
+  "filter": "",
+  "mult": ""
+ },
+ "rows": {
+  "read": 108,
+  "kept": 108,
+  "filtered": 0,
+  "dropped": 0
+ },
+ "converter": {
+  "file": "make_datasets_chi2.py",
+  "sha256": "b579f3bbe5a6b389614ca78bad395b871c6f48eb59271a35e56e6f69b107212b"
+ },
+ "data_sha256": "108223a21ce735476334cacfbe2c65907d75cd8d1a45df188001eee221314db9",
+ "created": "2026-12-11T18:41:52+00:00"
+}

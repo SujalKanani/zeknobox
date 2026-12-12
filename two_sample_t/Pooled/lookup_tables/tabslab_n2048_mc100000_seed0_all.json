@@ -1,0 +1,19 @@
+{
+ "name": "tabslab_n2048_mc100000_seed0_all",
+ "dist": "|t|",
+ "df": [
+  1,
+  2048
+ ],
+ "rows": 2048,
+ "columns": "df,lam,mu,sigma",
+ "n_mc": 100000,
+ "seed": 0,
+ "table_method": "lab",
+ "method": "Monte Carlo start (n_mc draws of |t(df)|, boxcox_normmax MLE, mean and sd of the transformed draws), then Nelder-Mead on the log-MSE of p = 1 - |erf(z/sqrt 2)| vs the two-sided p at the exact tail quantiles only (TAIL_POINTS)",
+ "seconds": 268.47721099853516,
+ "workers": 16,
+ "numpy": "2.1.2",
+ "made_by": "run_setup_pro.py (circuit_c1.table_rows)",
+ "created": "2026-12-11 21:03:38"
+}

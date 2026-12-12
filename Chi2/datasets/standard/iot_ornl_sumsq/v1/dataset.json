@@ -1,0 +1,33 @@
+{
+ "name": "iot_ornl_sumsq",
+ "version": "v1",
+ "test": "chi2var",
+ "columns": [
+  "A",
+  "value"
+ ],
+ "from_raw": {
+  "path": "raw/iot_ornl_sumsq/v1/iot_ornl_sumsq.xlsx",
+  "version": "v1",
+  "sha256": "9b6d43d6ded0de8af43756d247e65819801ca3ac7d3e8277bf1ce5919a861969"
+ },
+ "sheet": "data",
+ "column_map": {
+  "A": "A",
+  "value": "value",
+  "filter": "",
+  "mult": ""
+ },
+ "rows": {
+  "read": 75,
+  "kept": 75,
+  "filtered": 0,
+  "dropped": 0
+ },
+ "converter": {
+  "file": "make_datasets_chi2.py",
+  "sha256": "b579f3bbe5a6b389614ca78bad395b871c6f48eb59271a35e56e6f69b107212b"
+ },
+ "data_sha256": "00f3682df50b6482fb129e8822253bdce88a724b530931f8e48763f62bdcc9d5",
+ "created": "2026-12-11T18:41:57+00:00"
+}

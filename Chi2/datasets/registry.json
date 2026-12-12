@@ -1,0 +1,173 @@
+{
+ "test": "chi2var",
+ "entries": [
+  {
+   "name": "iot_ornl",
+   "version": "v1",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "iot_ornl.xlsx",
+   "raw_sha256": "8607c9e256cee089cbb76511c49803a799895d854b6116ef0e81ac39bbd96a6a",
+   "sheet": "data",
+   "column_map": {
+    "sample": "",
+    "value": "value",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "84b59879046d4355f40f0529a59d90449a0a511672114a444fe890f148804e2b",
+   "rows": 75,
+   "dropped": 0,
+   "created": "2026-11-23T19:25:32+00:00",
+   "status": "withdrawn",
+   "note": "anonymised raw file differs from the registered one; unused (IoT runs use iot_*_sumsq)",
+   "withdrawn": "2026-12-11T20:22:29+00:00"
+  },
+  {
+   "name": "iot_hai",
+   "version": "v1",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "iot_hai.xlsx",
+   "raw_sha256": "831d3f8acbec56b0fa37174369a5c45cd3a039a65d208f281a00433ef3e2eced",
+   "sheet": "data",
+   "column_map": {
+    "sample": "",
+    "value": "value",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "d293e517e6b0ec83aa33fde23d8ef9f4d782ea66386b3964117edd403cbffc81",
+   "rows": 108,
+   "dropped": 0,
+   "created": "2026-11-23T19:25:32+00:00",
+   "status": "withdrawn",
+   "note": "anonymised raw file differs from the registered one; unused (IoT runs use iot_*_sumsq)",
+   "withdrawn": "2026-12-11T20:22:27+00:00"
+  },
+  {
+   "name": "iot_hai",
+   "version": "v1_r2",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "iot_hai.xlsx",
+   "raw_sha256": "831d3f8acbec56b0fa37174369a5c45cd3a039a65d208f281a00433ef3e2eced",
+   "sheet": "data",
+   "column_map": {
+    "A": "",
+    "value": "value",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "2dffdededaf25d6cd77d91f9e69e7fd731a5ecd6db37ca5e7ac4cadbc1e0ac75",
+   "rows": 108,
+   "dropped": 0,
+   "created": "2026-12-01T19:03:21+00:00",
+   "status": "withdrawn",
+   "note": "anonymised raw file differs from the registered one; unused (IoT runs use iot_*_sumsq)",
+   "withdrawn": "2026-12-11T20:22:28+00:00"
+  },
+  {
+   "name": "iot_ornl",
+   "version": "v1_r2",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "iot_ornl.xlsx",
+   "raw_sha256": "8607c9e256cee089cbb76511c49803a799895d854b6116ef0e81ac39bbd96a6a",
+   "sheet": "data",
+   "column_map": {
+    "A": "",
+    "value": "value",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "e88de894775db0cb2329067410d7a3485aa45e9380f366667847055b5cb96a21",
+   "rows": 75,
+   "dropped": 0,
+   "created": "2026-12-01T19:03:21+00:00",
+   "status": "withdrawn",
+   "note": "anonymised raw file differs from the registered one; unused (IoT runs use iot_*_sumsq)",
+   "withdrawn": "2026-12-11T20:22:30+00:00"
+  },
+  {
+   "name": "iot_hai_sumsq",
+   "version": "v1",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "iot_hai_sumsq.xlsx",
+   "raw_sha256": "280efba192465b985a8986779438eed5b445379fcfc76162937036a3034b0935",
+   "sheet": "data",
+   "column_map": {
+    "A": "A",
+    "value": "value",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "108223a21ce735476334cacfbe2c65907d75cd8d1a45df188001eee221314db9",
+   "rows": 108,
+   "dropped": 0,
+   "created": "2026-12-11T18:41:52+00:00",
+   "status": "active"
+  },
+  {
+   "name": "iot_ornl_sumsq",
+   "version": "v1",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "iot_ornl_sumsq.xlsx",
+   "raw_sha256": "9b6d43d6ded0de8af43756d247e65819801ca3ac7d3e8277bf1ce5919a861969",
+   "sheet": "data",
+   "column_map": {
+    "A": "A",
+    "value": "value",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "00f3682df50b6482fb129e8822253bdce88a724b530931f8e48763f62bdcc9d5",
+   "rows": 75,
+   "dropped": 0,
+   "created": "2026-12-11T18:41:57+00:00",
+   "status": "active"
+  },
+  {
+   "name": "penguins",
+   "version": "v1",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "penguins.xlsx",
+   "raw_sha256": "4bfd5c26ecaff9445b71333fb79db1925e713dd95e5b36bd712d86491bd3813e",
+   "sheet": "penguins",
+   "column_map": {
+    "A": "",
+    "value": "flipper_length_mm",
+    "filter": "",
+    "mult": ""
+   },
+   "data_sha256": "7e8529b2903510a62c617fbd2e9d94d6e63005b151b74fc3b03f2887faa3652e",
+   "rows": 342,
+   "dropped": 2,
+   "created": "2026-12-12T01:26:06+00:00",
+   "status": "active"
+  },
+  {
+   "name": "penguins",
+   "version": "v1_r2",
+   "test": "chi2var",
+   "raw_version": "v1",
+   "raw_file": "penguins.xlsx",
+   "raw_sha256": "4bfd5c26ecaff9445b71333fb79db1925e713dd95e5b36bd712d86491bd3813e",
+   "sheet": "penguins",
+   "column_map": {
+    "A": "",
+    "value": "body_mass_g",
+    "filter": "",
+    "mult": "0.001"
+   },
+   "data_sha256": "9831cb6b5ec2f62c279b61eaecd0fc4bd6985404fe18ad945b659d07d4b4aa63",
+   "rows": 342,
+   "dropped": 2,
+   "created": "2026-12-12T02:05:07+00:00",
+   "status": "active"
+  }
+ ]
+}

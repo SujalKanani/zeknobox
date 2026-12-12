@@ -1,0 +1,18 @@
+# Exact versions of the env the paper results were made with (Python 3.10,
+# 2026-12-09); the same pins as ../create_zkpenv.sh (keep both in step). ezkl is pinned:
+# proof formats, instance layout and fixed-point behaviour are version specific.
+# torch: CPU build, pip install --extra-index-url https://download.pytorch.org/whl/cpu
+ezkl==23.0.5
+torch==2.9.0
+onnx==1.19.1
+onnxruntime==1.23.2
+protobuf==7.36.2
+numpy==2.1.2
+scipy==1.15.3
+psutil==7.2.2
+openpyxl==3.1.5     # dataset store (data.xlsx, registry.xlsx) and results.xlsx
+# tests only
+pytest==9.2.0
+pandas==2.3.3
+# Plot_results only (figures)
+matplotlib==3.10.9

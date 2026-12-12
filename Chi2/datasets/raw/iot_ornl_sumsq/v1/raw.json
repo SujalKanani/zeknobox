@@ -1,0 +1,17 @@
+{
+ "name": "iot_ornl_sumsq",
+ "version": "v1",
+ "test": "chi2var",
+ "source": "IOT_ORNL_data.csv zbar rows, Helmert embedding (k+1 values, centred SS = sum z^2 = T_res, df k); statistic of lab run.py",
+ "received": "2026-12-11T18:41:57+00:00",
+ "received_by": "",
+ "licence": "",
+ "original_path": "examples/raw/iot_ornl_sumsq.xlsx",
+ "files": [
+  {
+   "name": "iot_ornl_sumsq.xlsx",
+   "size": 8951,
+   "sha256": "9b6d43d6ded0de8af43756d247e65819801ca3ac7d3e8277bf1ce5919a861969"
+  }
+ ]
+}
